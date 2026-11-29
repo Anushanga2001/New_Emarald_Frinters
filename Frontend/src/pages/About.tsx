@@ -1,6 +1,8 @@
 import { Target, Users, Award, Globe } from 'lucide-react'
 import { Card, CardContent } from '@/components/ui/card'
 import { Leadership } from '@/components/about/Leadership'
+import { SwingHero } from '@/components/hero/SwingHero'
+import { ABOUT_SWING_ITEMS } from '@/components/hero/swing-hero.config'
 import { Seo } from '@/components/seo/Seo'
 
 export function AboutPage() {
@@ -41,17 +43,7 @@ export function AboutPage() {
         description="Founded in 2009, New Emarald Freighter is one of Sri Lanka's most trusted logistics partners, with strong connections to Colombo and Hambantota Ports and 15+ years of freight forwarding experience."
         path="/about"
       />
-      {/* Hero */}
-      <section className="bg-gradient-to-br from-navy via-navy to-primary/70 text-white py-16">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">About New Emarald Freighter</h1>
-            <p className="text-xl text-white/80">
-              Your trusted partner in freight forwarding and logistics since 2009
-            </p>
-          </div>
-        </div>
-      </section>
+      <SwingHero items={ABOUT_SWING_ITEMS} eyebrow="About New Emarald Freighter · Since 2009" />
 
       {/* Stats */}
       <section className="py-16 bg-secondary/50">
